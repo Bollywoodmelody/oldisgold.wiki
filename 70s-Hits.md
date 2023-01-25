@@ -1,0 +1,3 @@
+https://oldisgold.co.in/wp-content/uploads/2022/10/Muqaddar-Ka-Sikandar-mp3-songs-download-oldisgold.co_.in_.png
+
+Revisit the golden era of Indian cinema with our collection of [classic 1970s Hindi Mp3 songs](https://oldisgold.co.in/era/70s/). We have a huge selection of evergreen old classics to choose from, so you can enjoy the best music from the 70s right in your living room. Download these free mp3 songs today and experience the nostalgia of classic Bollywood hits. Old is Gold, and these timeless classics will never go out of style!
